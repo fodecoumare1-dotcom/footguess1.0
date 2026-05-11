@@ -1,0 +1,206 @@
+[
+  {
+    "answer": "Zinedine Zidane",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Zinedine_Zidane_2018.jpg",
+    "clubs": [
+      "Cannes",
+      "Bordeaux",
+      "Juventus",
+      "Real Madrid"
+    ]
+  },
+  {
+    "answer": "Ronaldinho",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ronaldinho_2019.jpg",
+    "clubs": [
+      "Grêmio",
+      "PSG",
+      "FC Barcelone",
+      "AC Milan",
+      "Flamengo",
+      "Atlético Mineiro"
+    ]
+  },
+  {
+    "answer": "Karim Benzema",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Karim_Benzema_2021.jpg",
+    "clubs": [
+      "Lyon",
+      "Real Madrid",
+      "Al-Ittihad"
+    ]
+  },
+  {
+    "answer": "Luis Suárez",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Luis_Su%C3%A1rez_2018.jpg",
+    "clubs": [
+      "Nacional",
+      "Groningen",
+      "Ajax",
+      "Liverpool",
+      "FC Barcelone",
+      "Atlético Madrid",
+      "Grêmio",
+      "Inter Miami"
+    ]
+  },
+  {
+    "answer": "Sergio Ramos",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Sergio_Ramos_2018.jpg",
+    "clubs": [
+      "Séville",
+      "Real Madrid",
+      "PSG",
+      "Séville"
+    ]
+  },
+  {
+    "answer": "Luka Modrić",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Luka_Modric_2018.jpg",
+    "clubs": [
+      "Dinamo Zagreb",
+      "Tottenham",
+      "Real Madrid"
+    ]
+  },
+  {
+    "answer": "Andrés Iniesta",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Andres_Iniesta_2012.jpg",
+    "clubs": [
+      "FC Barcelone",
+      "Vissel Kobe",
+      "Emirates Club"
+    ]
+  },
+  {
+    "answer": "Xavi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Xavi_Hernandez_2012.jpg",
+    "clubs": [
+      "FC Barcelone",
+      "Al-Sadd"
+    ]
+  },
+  {
+    "answer": "Zlatan Ibrahimović",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Zlatan_Ibrahimovi%C4%87_2018.jpg",
+    "clubs": [
+      "Malmö",
+      "Ajax",
+      "Juventus",
+      "Inter Milan",
+      "FC Barcelone",
+      "AC Milan",
+      "PSG",
+      "Manchester United",
+      "LA Galaxy",
+      "AC Milan"
+    ]
+  },
+  {
+    "answer": "Harry Kane",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Harry_Kane_in_Russia_2.jpg",
+    "clubs": [
+      "Tottenham",
+      "Bayern Munich"
+    ]
+  },
+  {
+    "answer": "Antoine Griezmann",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Antoine_Griezmann_2018.jpg",
+    "clubs": [
+      "Real Sociedad",
+      "Atlético Madrid",
+      "FC Barcelone",
+      "Atlético Madrid"
+    ]
+  },
+  {
+    "answer": "Paul Pogba",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/FRA-ARG_%2811%29_-_Paul_Pogba_%28cropped%29.jpg",
+    "clubs": [
+      "Manchester United",
+      "Juventus",
+      "Manchester United",
+      "Juventus"
+    ]
+  },
+  {
+    "answer": "Eden Hazard",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Eden_Hazard_2018.jpg",
+    "clubs": [
+      "Lille",
+      "Chelsea",
+      "Real Madrid"
+    ]
+  },
+  {
+    "answer": "Gareth Bale",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Gareth_Bale_2018.jpg",
+    "clubs": [
+      "Southampton",
+      "Tottenham",
+      "Real Madrid",
+      "Tottenham",
+      "Los Angeles FC"
+    ]
+  },
+  {
+    "answer": "Sadio Mané",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sadio_Man%C3%A9_2018.jpg",
+    "clubs": [
+      "Metz",
+      "RB Salzbourg",
+      "Southampton",
+      "Liverpool",
+      "Bayern Munich",
+      "Al-Nassr"
+    ]
+  },
+  {
+    "answer": "Kevin De Bruyne",
+    "image": "https://i.ibb.co/WWQ9j2H3/debruyne.webp",
+    "clubs": [
+      "Genk",
+      "Chelsea",
+      "Wolfsburg",
+      "Manchester City"
+    ]
+  },
+  {
+    "answer": "Vinicius Junior",
+    "image": "https://i.ibb.co/YBxJXmQd/vini.jpg",
+    "clubs": [
+      "Flamengo",
+      "Real Madrid"
+    ]
+  },
+  {
+    "answer": "Jude Bellingham",
+    "image": "https://i.ibb.co/Qvq37bSL/bellingham.jpg",
+    "clubs": [
+      "Birmingham City",
+      "Borussia Dortmund",
+      "Real Madrid"
+    ]
+  },
+  {
+    "answer": "Mohamed Salah",
+    "image": "https://i.ibb.co/G4SqKT40/salah.jpg",
+    "clubs": [
+      "Basel",
+      "Chelsea",
+      "Roma",
+      "Liverpool"
+    ]
+  },
+  {
+    "answer": "Robert Lewandowski",
+    "image": "https://i.ibb.co/HDrmg4Nj/lewandoski.jpg",
+    "clubs": [
+      "Lech Poznan",
+      "Borussia Dortmund",
+      "Bayern Munich",
+      "FC Barcelone"
+    ]
+  }
+]
